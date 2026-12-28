@@ -1,0 +1,15 @@
+# Built app and Xcode's own files
+*.app/
+DerivedData/
+build/
+xcuserdata/
+.DS_Store
+
+# Private data. Nothing here belongs in the repository.
+.env*
+*.pem
+*.p8
+*.p12
+settings.json
+activity.log
+signal-cli.log
